@@ -1,0 +1,29 @@
+name: pinjamku
+description: Aplikasi Penyewaan Perlengkapan Kuliah Mahasiswa
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  sqflite: ^2.3.0
+  path: ^1.9.0
+  shared_preferences: ^2.2.2
+  image_picker: ^1.0.7
+  crypto: ^3.0.3
+  url_launcher: ^6.3.0
+  sqflite_common_ffi_web: '>=0.4.5 <2.0.0'
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/items/
