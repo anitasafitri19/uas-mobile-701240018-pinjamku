@@ -70,6 +70,6 @@ lib/
   pages/   halaman aplikasi
 ```
 ## Screenshot
-<img src="screenshots/1.JPG" width="400"> <img src="screenshots/2.JPG" width="400">
-<img src="screenshots/3.JPG" width="400"> <img src="screenshots/4.JPG" width="400">
-<img src="screenshots/5.JPG" width="400">
+<img src="screenshots/1.png" width="400"> <img src="screenshots/2.png" width="400">
+<img src="screenshots/3.png" width="400"> <img src="screenshots/4.png" width="400">
+<img src="screenshots/5.png" width="400">
