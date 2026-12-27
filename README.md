@@ -1,5 +1,17 @@
 # PINJAMKU - Aplikasi Penyewaan Perlengkapan Kuliah Mahasiswa
 
+## Identitas
+- Nama: Anita Safitri
+- NIM: 701240018
+- Kelas: SI 5C
+
+## Deskripsi
+PinjamKu adalah aplikasi penyewaan perlengkapan kuliah. Aplikasi ini membantu mahasiswa yang membutuhkan perlengkapan kuliah untuk sementara tanpa harus membelinya.
+
+## Unduhan
+- APK: https://github.com/anitasafitri19/uas-mobile-701240018-pinjamku/releases/tag/v1.0.0
+- Video: https://youtu.be/Wprzr1Lw87o
+
 Flutter + Dart, SQLite, SharedPreferences, Image Picker, Date Picker.
 
 ## Menjalankan dan build APK
